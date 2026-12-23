@@ -14,6 +14,7 @@ python3 main.py
 ```
 
 The program writes `entry.txt` to `$MAKEFUN_OUTPUT_DIR` (or `/output`).
+Entry length: 105 characters (the API limit is 1..160).
 
 ---
 
